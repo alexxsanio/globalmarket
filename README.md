@@ -41,4 +41,4 @@ Columns:
 - DAY_OF_WEEK
 - PROFIT_MARGIN     
 - B2B
-- TIKTOK
+- ISTIKTOK
