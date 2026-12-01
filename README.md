@@ -40,5 +40,6 @@ Columns:
 - CAC
 - DAY_OF_WEEK
 - PROFIT_MARGIN     
-B2B
-ISTIKTOK
+- B2B
+- 
+IKTOK
