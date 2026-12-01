@@ -1,6 +1,6 @@
 # globalmarket
 
-A dataset sourced from multiple repo on kaggle.com with around 300k rows of transaction data including order_id, order_date, product_name, price, profit and more.
+A dataset sourced from multiple repo on kaggle.com merged and cleaned to around 300k rows of transaction data including order_id, order_date, product_name, price, profit and more.
 
 Columns:
 
